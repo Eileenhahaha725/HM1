@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <!--
+      <servlet> 标签用于注册 Servlet 类。
+      - servlet-name: 给这个 Servlet 起一个内部名称，可以随意取，但后面要用到。
+      - servlet-class: 填写你的 Servlet 类的完整路径，即 "包名.类名"。
+    -->
+    <servlet>
+        <servlet-name>MyPersonalInfoServlet</servlet-name>
+        <servlet-class>com.biantianyv.week2.homwork.PersonalInfoServlet</servlet-class>
+    </servlet>
+
+    <!--
+      <servlet-mapping> 标签用于将 URL 请求映射到你注册的 Servlet。
+      - servlet-name: 这里填写的名字必须和上面 <servlet> 标签里的 <servlet-name> 完全一致。
+      - url-pattern: 定义访问这个 Servlet 的 URL 路径。当你在浏览器访问 .../personal 时，就会触发这个 Servlet。
+    -->
+    <servlet-mapping>
+        <servlet-name>MyPersonalInfoServlet</servlet-name>
+        <url-pattern>/personal</url-pattern>
+    </servlet-mapping>
+
+</web-app>
